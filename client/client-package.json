@@ -1,7 +1,5 @@
 {
   "name": "satyambarnwal",
   "version": "1.0.0",
-  "description": "Personal site for Satyam Barnwal, founder of ZAP Innovations Pvt Ltd",
-  "homepage": "index.html",
-  "404": "404.html"
+  "homepage": "index.html"
 }
