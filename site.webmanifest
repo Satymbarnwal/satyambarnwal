@@ -1,0 +1,18 @@
+{
+  "name": "Satyam Barnwal — Founder, ZAP Innovations",
+  "short_name": "Satyam Barnwal",
+  "description": "Student founder from India building software that gives people back their time.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FFFFFF",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/satyam-cut.webp",
+      "sizes": "any",
+      "type": "image/webp"
+    }
+  ]
+}
